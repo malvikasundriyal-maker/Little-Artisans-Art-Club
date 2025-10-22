@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Little Artisans Art Club</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdfbfb url('background.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+    }
+
+    .overlay {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      min-width: 320px;
+      padding: 30px;
+      background: linear-gradient(135deg, #ffe1e1, #e0f7fa);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    header img {
+      max-width: 180px;
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      color: #3b2e8a;
+      font-size: clamp(28px, 4vw, 42px);
+      margin: 0;
+    }
+
+    p.lead {
+      color: #2d7a46;
+      font-weight: bold;
+      margin-top: 10px;
+      font-size: clamp(16px, 2vw, 20px);
+    }
+
+    section h3 {
+      font-size: clamp(20px, 2.5vw, 26px);
+      color: #3b2e8a;
+      margin-top: 25px;
+      margin-bottom: 15px;
+    }
+
+    ul.activities {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+      padding: 0;
+      justify-content: center;
+    }
+
+    ul.activities li {
+      background: rgba(255, 255, 255, 0.8);
+      padding: 12px 16px;
+      border-radius: 8px;
+      flex: 1 1 40%;
+      text-align: center;
+      font-size: clamp(14px, 1.6vw, 17px);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    /* REGISTER NOW Button */
+    .register-btn {
+      display: inline-block;
+      background-color: #FF6F61;
+      color: white;
+      padding: 15px 30px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      font-size: 16px;
+      margin: 25px 0;
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: clamp(14px, 1.5vw, 16px);
+      color: #555;
+      line-height: 1.6;
+    }
+
+    footer a {
+      color: #3b2e8a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px;
+        width: 95%;
+      }
+      header img {
+        max-width: 130px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="overlay">
+    <div class="container">
+      <header>
+        <img src="edited-photo.png" alt="Little Artisans Art Club Logo" />
+        <h1>Little Artisans Art Club</h1>
+        <p class="lead">Creative clubs & camps for kids aged 5+</p>
+      </header>
+
+      <section>
+        <h3>✨ What We Do</h3>
+        <ul class="activities">
+          <li>🖌️ Drawing & Painting</li>
+          <li>✏️ Sketching</li>
+          <li>🧱 Clay Modelling</li>
+          <li>📐 Origami & Crafts</li>
+          <li>💍 Jewellery Making</li>
+          <li>🌈 Fun & Creativity</li>
+        </ul>
+      </section>
+
+      <!-- REGISTER NOW Button -->
+      <div>
+        <a class="register-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScoMEqq5UJahTXo2rYZE8157KjzqRINuGWKpyCSL4vtq0MPDg/viewform?usp=sharing&ouid=102705842122985377213" target="_blank">
+          REGISTER NOW!
+        </a>
+      </div>
+
+      <footer>
+        📧 <a href="mailto:Little.Artisans@outlook.com">Little.Artisans@outlook.com</a><br>
+        📞 <a href="tel:+447922257433">07922 257433</a> | <a href="tel:+447894162076">07894 162076</a><br>
+        📍 North Harrow, UK <br>
+        © 2025 Little Artisans Art Club
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
